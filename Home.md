@@ -1,0 +1,3 @@
+Welcome to the ling wiki!
+
+A simple test on GitHub....
